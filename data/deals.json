@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T01:50:30.265106+00:00",
+  "generated_at": "2026-12-30T09:11:03.293285+00:00",
   "sources": [
     {
       "id": "oz-popular",
@@ -10,10 +10,9 @@
       "url": "https://www.ozbargain.com.au/feed",
       "page_url": "https://www.ozbargain.com.au/",
       "last_success": "2026-12-30T01:49:06.870800+00:00",
-      "attempted_at": "2026-12-30T01:49:06.588351+00:00",
-      "status": "ok",
-      "count": 20,
-      "message": "Public listing collected"
+      "attempted_at": "2026-12-30T09:10:08.395941+00:00",
+      "status": "error",
+      "message": "The read operation timed out"
     },
     {
       "id": "oz-new",
@@ -23,10 +22,9 @@
       "url": "https://www.ozbargain.com.au/deals/feed",
       "page_url": "https://www.ozbargain.com.au/deals",
       "last_success": "2026-12-30T01:49:07.141333+00:00",
-      "attempted_at": "2026-12-30T01:49:06.870825+00:00",
-      "status": "ok",
-      "count": 30,
-      "message": "Public listing collected"
+      "attempted_at": "2026-12-30T09:10:33.449348+00:00",
+      "status": "error",
+      "message": "HTTP Error 502: Bad Gateway"
     },
     {
       "id": "oz-freebies",
@@ -36,10 +34,9 @@
       "url": "https://www.ozbargain.com.au/freebies/feed",
       "page_url": "https://www.ozbargain.com.au/freebies",
       "last_success": "2026-12-30T01:49:07.485677+00:00",
-      "attempted_at": "2026-12-30T01:49:07.141351+00:00",
-      "status": "ok",
-      "count": 30,
-      "message": "Public listing collected"
+      "attempted_at": "2026-12-30T09:10:33.729418+00:00",
+      "status": "error",
+      "message": "The read operation timed out"
     },
     {
       "id": "reddit-all",
@@ -48,7 +45,7 @@
       "kind": "atom",
       "url": "https://www.reddit.com/r/all/.rss?limit=25",
       "last_success": "2026-10-27T06:07:03.862772+00:00",
-      "attempted_at": "2026-12-30T01:49:07.485691+00:00",
+      "attempted_at": "2026-12-30T09:10:58.931564+00:00",
       "status": "error",
       "message": "HTTP Error 404: Not Found"
     },
@@ -59,9 +56,9 @@
       "kind": "atom",
       "url": "https://www.reddit.com/r/australia/.rss?limit=25",
       "last_success": "2026-11-02T07:31:00.963157+00:00",
-      "attempted_at": "2026-12-30T01:49:09.592334+00:00",
+      "attempted_at": "2026-12-30T09:11:01.008333+00:00",
       "status": "error",
-      "message": "HTTP Error 429: Too Many Requests"
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "id": "jet-community",
@@ -72,10 +69,9 @@
       "community": true,
       "page_url": "https://www.ozbargain.com.au/deals/jetstar.com",
       "last_success": "2026-12-30T01:49:11.919199+00:00",
-      "attempted_at": "2026-12-30T01:49:11.685806+00:00",
-      "status": "ok",
-      "count": 10,
-      "message": "Public listing collected"
+      "attempted_at": "2026-12-30T09:11:03.051668+00:00",
+      "status": "error",
+      "message": "HTTP Error 502: Bad Gateway"
     },
     {
       "id": "jet-wff-packages",
@@ -190,7 +186,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -236,7 +233,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -288,7 +286,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -335,7 +334,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -383,7 +383,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -428,7 +429,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -474,7 +476,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -521,7 +524,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -568,7 +572,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -629,7 +634,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -684,7 +690,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -736,7 +743,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -778,7 +786,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -827,7 +836,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -877,7 +887,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -924,7 +935,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -967,7 +979,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1014,7 +1027,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1060,7 +1074,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1111,7 +1126,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1152,7 +1168,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1198,7 +1215,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1240,7 +1258,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1285,7 +1304,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1335,7 +1355,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1380,7 +1401,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1426,7 +1448,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1474,7 +1497,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1523,7 +1547,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1568,7 +1593,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1617,7 +1643,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1665,7 +1692,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1713,7 +1741,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1761,7 +1790,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1809,7 +1839,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1855,7 +1886,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1901,7 +1933,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1951,7 +1984,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -1999,7 +2033,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2049,7 +2084,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2095,7 +2131,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2145,7 +2182,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2191,7 +2229,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2238,7 +2277,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2281,7 +2321,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2325,7 +2366,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2370,7 +2412,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2412,7 +2455,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2455,7 +2499,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2498,7 +2543,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2539,7 +2585,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2584,7 +2631,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2632,7 +2680,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2674,7 +2723,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2723,7 +2773,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2766,7 +2817,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2812,7 +2864,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2860,7 +2913,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2908,7 +2962,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -2956,7 +3011,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -3001,7 +3057,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -3045,7 +3102,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -3092,7 +3150,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -3134,7 +3193,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -3180,7 +3240,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -3228,7 +3289,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -3280,7 +3342,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -3326,7 +3389,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -3371,7 +3435,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -3422,7 +3487,8 @@
         }
       ],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -3466,7 +3532,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "jetstar",
@@ -3522,7 +3589,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "jetstar",
@@ -3568,7 +3636,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "jetstar",
@@ -3620,7 +3689,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "jetstar",
@@ -3668,7 +3738,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "jetstar",
@@ -3712,7 +3783,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "jetstar",
@@ -3757,7 +3829,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "jetstar",
@@ -3802,7 +3875,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "jetstar",
@@ -3844,7 +3918,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "jetstar",
@@ -3897,7 +3972,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "jetstar",
@@ -3946,7 +4022,8 @@
       "last_seen": "2026-12-30T01:50:30.265106+00:00",
       "price_history": [],
       "previous_price": null,
-      "stale": false
+      "stale": true,
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -3993,7 +4070,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4043,7 +4120,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4094,7 +4171,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4143,7 +4220,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4190,7 +4267,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4240,7 +4317,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4288,7 +4365,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4335,7 +4412,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4378,7 +4455,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4424,7 +4501,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4472,7 +4549,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4522,7 +4599,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4563,7 +4640,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4603,7 +4680,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4654,7 +4731,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4703,7 +4780,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4745,7 +4822,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4795,7 +4872,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4843,7 +4920,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4893,7 +4970,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4940,7 +5017,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -4986,7 +5063,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5044,7 +5121,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5089,7 +5166,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5137,7 +5214,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "jetstar",
@@ -5193,7 +5270,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5245,7 +5322,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5298,7 +5375,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5349,7 +5426,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5409,7 +5486,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5459,7 +5536,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5512,7 +5589,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5562,7 +5639,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5609,7 +5686,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5662,7 +5739,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5713,7 +5790,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5759,7 +5836,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5808,7 +5885,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5852,7 +5929,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5895,7 +5972,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5943,7 +6020,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -5992,7 +6069,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6039,7 +6116,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6090,7 +6167,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6139,7 +6216,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6179,7 +6256,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6228,7 +6305,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6277,7 +6354,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6326,7 +6403,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6377,7 +6454,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6422,7 +6499,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6472,7 +6549,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6520,7 +6597,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6563,7 +6640,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6613,7 +6690,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6663,7 +6740,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6712,7 +6789,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6758,7 +6835,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6812,7 +6889,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6861,7 +6938,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6910,7 +6987,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -6961,7 +7038,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7005,7 +7082,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7052,7 +7129,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7096,7 +7173,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "jetstar",
@@ -7152,7 +7229,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7202,7 +7279,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7255,7 +7332,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7306,7 +7383,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7357,7 +7434,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7407,7 +7484,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7457,7 +7534,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7506,7 +7583,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7559,7 +7636,7 @@
       ],
       "previous_price": 794.4,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7605,7 +7682,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7649,7 +7726,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7694,7 +7771,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7743,7 +7820,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7797,7 +7874,7 @@
       ],
       "previous_price": 601.2,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7849,7 +7926,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7898,7 +7975,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7949,7 +8026,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -7998,7 +8075,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8047,7 +8124,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8104,7 +8181,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8146,7 +8223,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8195,7 +8272,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8238,7 +8315,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8280,7 +8357,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8324,7 +8401,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8373,7 +8450,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8422,7 +8499,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8472,7 +8549,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8521,7 +8598,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8565,7 +8642,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8616,7 +8693,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8666,7 +8743,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8716,7 +8793,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8762,7 +8839,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8810,7 +8887,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8858,7 +8935,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8911,7 +8988,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -8961,7 +9038,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9010,7 +9087,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9057,7 +9134,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9106,7 +9183,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9156,7 +9233,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9206,7 +9283,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9248,7 +9325,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9297,7 +9374,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9344,7 +9421,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9393,7 +9470,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9442,7 +9519,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9488,7 +9565,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9539,7 +9616,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9582,7 +9659,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9632,7 +9709,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9675,7 +9752,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9724,7 +9801,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9772,7 +9849,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9818,7 +9895,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9864,7 +9941,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9906,7 +9983,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -9955,7 +10032,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10003,7 +10080,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10051,7 +10128,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10100,7 +10177,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10151,7 +10228,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10200,7 +10277,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10242,7 +10319,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10292,7 +10369,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10337,7 +10414,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10383,7 +10460,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10433,7 +10510,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10486,7 +10563,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10538,7 +10615,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10590,7 +10667,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10643,7 +10720,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10695,7 +10772,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10743,7 +10820,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10794,7 +10871,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10846,7 +10923,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10900,7 +10977,7 @@
       ],
       "previous_price": 989.0,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -10950,7 +11027,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11006,7 +11083,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11053,7 +11130,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11101,7 +11178,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11154,7 +11231,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11205,7 +11282,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11254,7 +11331,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11298,7 +11375,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11345,7 +11422,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11393,7 +11470,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11442,7 +11519,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11483,7 +11560,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11532,7 +11609,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11577,7 +11654,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11632,7 +11709,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11679,7 +11756,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11728,7 +11805,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11775,7 +11852,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11826,7 +11903,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11876,7 +11953,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11926,7 +12003,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -11973,7 +12050,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12024,7 +12101,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12072,7 +12149,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12124,7 +12201,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12170,7 +12247,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12214,7 +12291,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12257,7 +12334,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12301,7 +12378,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12345,7 +12422,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12389,7 +12466,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12436,7 +12513,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12484,7 +12561,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12533,7 +12610,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12578,7 +12655,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12620,7 +12697,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12665,7 +12742,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12709,7 +12786,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "jetstar",
@@ -12759,7 +12836,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12811,7 +12888,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12865,7 +12942,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12917,7 +12994,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -12968,7 +13045,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13019,7 +13096,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13069,7 +13146,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13122,7 +13199,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13175,7 +13252,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13224,7 +13301,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13284,7 +13361,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13334,7 +13411,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13383,7 +13460,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13432,7 +13509,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13482,7 +13559,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13535,7 +13612,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13587,7 +13664,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13638,7 +13715,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13688,7 +13765,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13744,7 +13821,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13794,7 +13871,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13844,7 +13921,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13894,7 +13971,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13944,7 +14021,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -13994,7 +14071,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14042,7 +14119,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14091,7 +14168,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14141,7 +14218,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14191,7 +14268,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14241,7 +14318,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14284,7 +14361,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14328,7 +14405,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14374,7 +14451,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14426,7 +14503,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14478,7 +14555,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14528,7 +14605,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14578,7 +14655,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14624,7 +14701,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14675,7 +14752,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14735,7 +14812,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14789,7 +14866,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14838,7 +14915,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14885,7 +14962,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14932,7 +15009,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -14974,7 +15051,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15021,7 +15098,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15071,7 +15148,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15129,7 +15206,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15176,7 +15253,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15226,7 +15303,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15273,7 +15350,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15323,7 +15400,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15375,7 +15452,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15427,7 +15504,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15478,7 +15555,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15526,7 +15603,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15576,7 +15653,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15627,7 +15704,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15676,7 +15753,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15728,7 +15805,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15777,7 +15854,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15845,7 +15922,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15892,7 +15969,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15941,7 +16018,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -15990,7 +16067,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16038,7 +16115,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16084,7 +16161,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16131,7 +16208,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16179,7 +16256,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16230,7 +16307,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16282,7 +16359,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16333,7 +16410,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16384,7 +16461,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16437,7 +16514,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16485,7 +16562,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16533,7 +16610,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16578,7 +16655,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16632,7 +16709,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16685,7 +16762,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16733,7 +16810,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16784,7 +16861,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16832,7 +16909,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16882,7 +16959,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16933,7 +17010,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -16982,7 +17059,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17031,7 +17108,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17080,7 +17157,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17133,7 +17210,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17184,7 +17261,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17233,7 +17310,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17282,7 +17359,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17332,7 +17409,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17381,7 +17458,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17434,7 +17511,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17483,7 +17560,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17525,7 +17602,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17575,7 +17652,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17626,7 +17703,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17672,7 +17749,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17721,7 +17798,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17771,7 +17848,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17821,7 +17898,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17864,7 +17941,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17912,7 +17989,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -17961,7 +18038,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18010,7 +18087,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18061,7 +18138,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18111,7 +18188,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18158,7 +18235,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18208,7 +18285,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18254,7 +18331,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18303,7 +18380,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18350,7 +18427,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18400,7 +18477,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18451,7 +18528,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18501,7 +18578,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18551,7 +18628,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18599,7 +18676,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18648,7 +18725,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18701,7 +18778,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18750,7 +18827,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18799,7 +18876,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18848,7 +18925,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18896,7 +18973,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18947,7 +19024,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -18997,7 +19074,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19046,7 +19123,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19094,7 +19171,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19145,7 +19222,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19194,7 +19271,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19240,7 +19317,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19284,7 +19361,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19334,7 +19411,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19382,7 +19459,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19426,7 +19503,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19469,7 +19546,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19518,7 +19595,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19564,7 +19641,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19611,7 +19688,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19663,7 +19740,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19746,7 +19823,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19805,7 +19882,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19856,7 +19933,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19907,7 +19984,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19949,7 +20026,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -19997,7 +20074,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20048,7 +20125,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20097,7 +20174,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20144,7 +20221,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20194,7 +20271,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20243,7 +20320,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20290,7 +20367,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20332,7 +20409,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20382,7 +20459,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20431,7 +20508,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20483,7 +20560,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20532,7 +20609,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20581,7 +20658,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20629,7 +20706,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20681,7 +20758,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20732,7 +20809,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20782,7 +20859,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20827,7 +20904,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20873,7 +20950,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20919,7 +20996,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -20969,7 +21046,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21019,7 +21096,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21073,7 +21150,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21124,7 +21201,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21172,7 +21249,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21214,7 +21291,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21264,7 +21341,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21312,7 +21389,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21362,7 +21439,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21412,7 +21489,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21462,7 +21539,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21516,7 +21593,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21567,7 +21644,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21618,7 +21695,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21667,7 +21744,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21719,7 +21796,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21771,7 +21848,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21828,7 +21905,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21877,7 +21954,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21927,7 +22004,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -21976,7 +22053,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22027,7 +22104,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22076,7 +22153,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22125,7 +22202,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22178,7 +22255,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22228,7 +22305,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22273,7 +22350,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22319,7 +22396,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22366,7 +22443,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22409,7 +22486,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22460,7 +22537,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22508,7 +22585,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22558,7 +22635,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22617,7 +22694,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22669,7 +22746,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22719,7 +22796,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22769,7 +22846,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22816,7 +22893,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22863,7 +22940,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22917,7 +22994,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -22965,7 +23042,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23012,7 +23089,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23064,7 +23141,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23114,7 +23191,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23164,7 +23241,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23213,7 +23290,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23264,7 +23341,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23312,7 +23389,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23360,7 +23437,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23412,7 +23489,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23457,7 +23534,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23506,7 +23583,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23556,7 +23633,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23606,7 +23683,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23653,7 +23730,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23702,7 +23779,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23755,7 +23832,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23801,7 +23878,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23844,7 +23921,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23888,7 +23965,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23930,7 +24007,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -23983,7 +24060,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24037,7 +24114,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24087,7 +24164,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24137,7 +24214,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24184,7 +24261,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24234,7 +24311,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24277,7 +24354,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24328,7 +24405,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24385,7 +24462,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24439,7 +24516,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24486,7 +24563,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24535,7 +24612,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24584,7 +24661,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24638,7 +24715,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24690,7 +24767,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24738,7 +24815,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24790,7 +24867,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24841,7 +24918,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24892,7 +24969,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24944,7 +25021,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -24991,7 +25068,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25041,7 +25118,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25093,7 +25170,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25142,7 +25219,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25189,7 +25266,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25242,7 +25319,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25291,7 +25368,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25339,7 +25416,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25388,7 +25465,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25439,7 +25516,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25488,7 +25565,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25539,7 +25616,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25588,7 +25665,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25643,7 +25720,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25693,7 +25770,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25745,7 +25822,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25796,7 +25873,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25843,7 +25920,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25887,7 +25964,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25930,7 +26007,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -25972,7 +26049,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26014,7 +26091,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26067,7 +26144,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26116,7 +26193,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26165,7 +26242,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26214,7 +26291,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26264,7 +26341,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26311,7 +26388,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26360,7 +26437,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26409,7 +26486,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26457,7 +26534,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26507,7 +26584,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26557,7 +26634,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26605,7 +26682,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26654,7 +26731,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26702,7 +26779,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26772,7 +26849,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26821,7 +26898,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26869,7 +26946,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26918,7 +26995,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -26968,7 +27045,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27017,7 +27094,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27060,7 +27137,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27111,7 +27188,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27159,7 +27236,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27209,7 +27286,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27260,7 +27337,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27313,7 +27390,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27364,7 +27441,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27414,7 +27491,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27463,7 +27540,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27513,7 +27590,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27565,7 +27642,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27612,7 +27689,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27662,7 +27739,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27713,7 +27790,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27777,7 +27854,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27822,7 +27899,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27870,7 +27947,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27920,7 +27997,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -27967,7 +28044,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28017,7 +28094,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28064,7 +28141,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28115,7 +28192,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28163,7 +28240,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28212,7 +28289,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28263,7 +28340,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28311,7 +28388,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28366,7 +28443,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28414,7 +28491,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28464,7 +28541,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28524,7 +28601,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28574,7 +28651,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28616,7 +28693,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28665,7 +28742,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28718,7 +28795,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28766,7 +28843,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28816,7 +28893,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28865,7 +28942,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28915,7 +28992,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -28966,7 +29043,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29016,7 +29093,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29063,7 +29140,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29108,7 +29185,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29150,7 +29227,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29195,7 +29272,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29237,7 +29314,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29280,7 +29357,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29325,7 +29402,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29368,7 +29445,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29410,7 +29487,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29454,7 +29531,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29502,7 +29579,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29551,7 +29628,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29593,7 +29670,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29637,7 +29714,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29685,7 +29762,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29732,7 +29809,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29778,7 +29855,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29825,7 +29902,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29873,7 +29950,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29926,7 +30003,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -29979,7 +30056,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30028,7 +30105,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30078,7 +30155,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30127,7 +30204,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30177,7 +30254,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30227,7 +30304,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30273,7 +30350,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30320,7 +30397,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30369,7 +30446,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30412,7 +30489,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30463,7 +30540,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30509,7 +30586,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30583,7 +30660,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30632,7 +30709,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30683,7 +30760,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30725,7 +30802,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30771,7 +30848,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30822,7 +30899,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30868,7 +30945,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30918,7 +30995,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -30970,7 +31047,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31019,7 +31096,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31070,7 +31147,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31119,7 +31196,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31162,7 +31239,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31205,7 +31282,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31247,7 +31324,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31291,7 +31368,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31334,7 +31411,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31377,7 +31454,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31419,7 +31496,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31469,7 +31546,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31518,7 +31595,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31573,7 +31650,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31624,7 +31701,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31672,7 +31749,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31723,7 +31800,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31776,7 +31853,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31824,7 +31901,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31875,7 +31952,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31926,7 +32003,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -31982,7 +32059,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32028,7 +32105,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32074,7 +32151,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32120,7 +32197,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32167,7 +32244,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32213,7 +32290,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32262,7 +32339,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32311,7 +32388,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32360,7 +32437,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32409,7 +32486,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32460,7 +32537,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32510,7 +32587,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32558,7 +32635,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32609,7 +32686,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32658,7 +32735,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32706,7 +32783,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32757,7 +32834,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32806,7 +32883,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32858,7 +32935,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32915,7 +32992,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -32965,7 +33042,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33014,7 +33091,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33057,7 +33134,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33101,7 +33178,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33145,7 +33222,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33194,7 +33271,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33238,7 +33315,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33280,7 +33357,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33323,7 +33400,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33365,7 +33442,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33415,7 +33492,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33468,7 +33545,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33518,7 +33595,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33570,7 +33647,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33624,7 +33701,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33674,7 +33751,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33715,7 +33792,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33763,7 +33840,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33813,7 +33890,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33867,7 +33944,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33916,7 +33993,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -33964,7 +34041,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34013,7 +34090,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34061,7 +34138,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34109,7 +34186,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34156,7 +34233,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34205,7 +34282,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34254,7 +34331,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34301,7 +34378,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34351,7 +34428,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34400,7 +34477,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34452,7 +34529,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34500,7 +34577,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34541,7 +34618,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34590,7 +34667,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34641,7 +34718,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34692,7 +34769,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34741,7 +34818,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34792,7 +34869,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34840,7 +34917,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34883,7 +34960,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34925,7 +35002,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -34976,7 +35053,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35018,7 +35095,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35072,7 +35149,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35152,7 +35229,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35197,7 +35274,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35245,7 +35322,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35296,7 +35373,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35346,7 +35423,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35396,7 +35473,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35448,7 +35525,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35498,7 +35575,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35548,7 +35625,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35599,7 +35676,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35647,7 +35724,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35696,7 +35773,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35748,7 +35825,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35798,7 +35875,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35847,7 +35924,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35895,7 +35972,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -35980,7 +36057,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36031,7 +36108,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36081,7 +36158,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36122,7 +36199,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36169,7 +36246,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36216,7 +36293,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36264,7 +36341,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36313,7 +36390,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36362,7 +36439,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36411,7 +36488,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36452,7 +36529,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36494,7 +36571,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36546,7 +36623,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36596,7 +36673,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36644,7 +36721,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36724,7 +36801,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36771,7 +36848,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36815,7 +36892,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36864,7 +36941,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36912,7 +36989,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36955,7 +37032,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -36997,7 +37074,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -37040,7 +37117,7 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -37088,7 +37165,7 @@
       ],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     },
     {
       "group": "ozbargain",
@@ -37130,11 +37207,11 @@
       "price_history": [],
       "previous_price": null,
       "stale": true,
-      "stale_reason": "No longer in latest listing"
+      "stale_reason": "Source has not been checked successfully"
     }
   ],
   "collection_run": {
-    "id": 52657579910,
+    "id": 52718334689,
     "attempt": 1
   }
 }
